@@ -1,3 +1,9 @@
+indiepop-radio (2.1.1-1) unstable; urgency=medium
+
+  * Corrige manchas negras en la barra de desplazamiento.
+
+ -- Indie Pop Radio <contacto@indiepopradio.com.uy>  Mon, 28 Dec 2026 06:42:00 -0300
+
 indiepop-radio (2.1.0-1) unstable; urgency=medium
 
   * Compatible con Qt 6 (PySide6); en Ubuntu sigue usando Qt 5.

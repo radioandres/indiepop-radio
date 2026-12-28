@@ -15,6 +15,13 @@
   </description>
   <launchable type="desktop-id">uy.com.indiepopradio.Player.desktop</launchable>
   <url type="homepage">https://indiepopradio.com.uy</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/radioandres/indiepop-radio/898800b24193b994703465840320c9c19d88385b/data/screenshots/principal.png</image>
+      <caption>Ventana principal</caption>
+      <caption xml:lang="en">Main window</caption>
+    </screenshot>
+  </screenshots>
   <content_rating type="oars-1.1"/>
-  <releases><release version="2.1.0" date="2026-12-28"/></releases>
+  <releases><release version="2.1.1" date="2026-12-28"/><release version="2.1.0" date="2026-12-28"/></releases>
 </component>

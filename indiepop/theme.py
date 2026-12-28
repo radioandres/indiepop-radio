@@ -67,8 +67,8 @@ QMenu::separator {{ height: 1px; background: {p['line']}; margin: 5px 8px; }}
 QDialog, QMessageBox {{ background: {p['surface']}; }}
 QMessageBox QLabel {{ color: {p['text']}; }}
 QScrollArea, QScrollArea > QWidget > QWidget {{ background: transparent; border: 0; }}
-QScrollBar:vertical {{ background: transparent; width: 8px; margin: 0; }}
+QScrollBar:vertical {{ background: {p['bg']}; border: 0; width: 8px; margin: 0; }}
 QScrollBar::handle:vertical {{ background: {p['line']}; border-radius: 4px; min-height: 28px; }}
-QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical,
-QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {{ height: 0; background: transparent; }}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {{ height: 0; border: 0; background: {p['bg']}; }}
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {{ background: {p['bg']}; }}
 """

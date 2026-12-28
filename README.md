@@ -3,7 +3,7 @@
 Licencia: GPL-3.0-or-later (ver `LICENSE` y `LICENSE-ASSETS.md`).
 Qt 6 (PySide6) si está instalado; si no, Qt 5 (PyQt5).
 
-    sudo apt install ./indiepop-radio_2.1.0-1_all.deb   # instalar
+    sudo apt install ./indiepop-radio_2.1.1-1_all.deb   # instalar
     DESTDIR=/tmp/raiz PREFIX=/usr ./install.sh          # instalar archivos
     ./build-deb.sh                                      # armar el paquete
     python3 -m unittest discover -s tests               # pruebas

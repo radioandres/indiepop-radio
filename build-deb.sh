@@ -3,7 +3,7 @@
 set -eu
 umask 022
 HERE=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-VERSION=2.1.0-1
+VERSION=2.1.1-1
 OUT=${1:-"$HERE/indiepop-radio_${VERSION}_all.deb"}
 STAGE=$(mktemp -d)
 trap 'rm -rf "$STAGE"' EXIT
