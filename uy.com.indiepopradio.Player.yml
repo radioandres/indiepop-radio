@@ -1,21 +1,20 @@
 app-id: uy.com.indiepopradio.Player
 runtime: org.kde.Platform
-runtime-version: '6.10'
+runtime-version: '6.11'
 sdk: org.kde.Sdk
 base: io.qt.PySide.BaseApp
-base-version: '6.10'
+base-version: '6.11'
 
 command: indiepop-radio
 
 finish-args:
-    - --share=ipc
+  - --share=ipc
   - --socket=fallback-x11
   - --socket=wayland
   - --device=dri
   - --socket=pulseaudio
   - --share=network
-  - --own-name=org.mpris.MediaPlayer2.indiepop-radio.*
-  - --own-name=https://uy.com.indiepopradio.Player
+  - --talk-name=org.kde.StatusNotifierWatcher
 
 build-options:
   env:
@@ -26,25 +25,15 @@ cleanup-commands:
   - /app/cleanup-BaseApp.sh
 
 modules:
-  - name: indiepop-radio
+  # Dependencia para integración MPRIS2 / teclas multimedia
+  - name: python3-dbus
     buildsystem: simple
     build-commands:
-      - install -Dm755 indiepop-radio /app/bin/indiepop-radio
-      - mkdir -p /app/share/indiepop-radio
-      - cp -r indiepop /app/share/indiepop-radio/
-      - cp -r data /app/share/indiepop-radio/
-      - install -Dm644 packaging/uy.com.indiepopradio.Player.desktop /app/share/applications/uy.com.indiepopradio.Player.desktop
-      - install -Dm644 packaging/uy.com.indiepopradio.Player.metainfo.xml /app/share/metainfo/uy.com.indiepopradio.Player.metainfo.xml
-      - install -Dm644 data/icons/16.png /app/share/icons/hicolor/16x16/apps/uy.com.indiepopradio.Player.png
-      - install -Dm644 data/icons/22.png /app/share/icons/hicolor/22x22/apps/uy.com.indiepopradio.Player.png
-      - install -Dm644 data/icons/24.png /app/share/icons/hicolor/24x24/apps/uy.com.indiepopradio.Player.png
-      - install -Dm644 data/icons/32.png /app/share/icons/hicolor/32x32/apps/uy.com.indiepopradio.Player.png
-      - install -Dm644 data/icons/48.png /app/share/icons/hicolor/48x48/apps/uy.com.indiepopradio.Player.png
-      - install -Dm644 data/icons/64.png /app/share/icons/hicolor/64x64/apps/uy.com.indiepopradio.Player.png
-      - install -Dm644 data/icons/128.png /app/share/icons/hicolor/128x128/apps/uy.com.indiepopradio.Player.png
-      - install -Dm644 data/icons/256.png /app/share/icons/hicolor/256x256/apps/uy.com.indiepopradio.Player.png
-      - install -Dm644 data/icons/512.png /app/share/icons/hicolor/512x512/apps/uy.com.indiepopradio.Player.png
-
+      - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}" --prefix=${FLATPAK_DEST} "dbus-python" --no-build-isolation
+    sources:
+      - type: file
+        url: https://pythonhosted.org
+        sha256: ad67819308618b5069537be237f8e68ca1c7fcc95ee4a121fe6845b1418248f8
     sources:
       - type: git
         url: https://github.com/radioandres/indiepop-radio.git
