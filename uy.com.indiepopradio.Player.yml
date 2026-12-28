@@ -35,11 +35,11 @@ modules:
         url: https://files.pythonhosted.org/packages/f3/cc/23f24bc7cbfec3a0ab508b7e11bc98837d77a91445d5f666a8545353a147/dbus_python-1.5.1.tar.gz
         sha256: 57423cf87d09b7d084f420b55b737fe654c33339b06df77945620d97795c6ac4 
 
- - name: indiepop-radio
-   buildsystem: simple
-   build-commands:
-     - PREFIX=/app ./install.sh
-     - install -Dm644 LICENSE /app/share/licenses/uy.com.indiepopradio.Player/LICENSE
+  - name: indiepop-radio
+    buildsystem: simple
+    build-commands:
+      - PREFIX=/app ./install.sh
+      - install -Dm644 LICENSE /app/share/licenses/uy.com.indiepopradio.Player/LICENSE
     sources:
       - type: git
         url: https://github.com/radioandres/indiepop-radio.git
