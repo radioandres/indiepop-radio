@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>uy.com.indiepopradio.Player</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Indie Pop Radio</name>
+  <summary>Indie pop en español desde Uruguay</summary>
+  <summary xml:lang="en">Spanish-language indie pop from Uruguay</summary>
+  <developer id="uy.com.indiepopradio">
+    <name>Indie Pop Radio</name>
+  </developer>
+  <description>
+    <p>Reproductor de escritorio de Indie Pop Radio: tema actual y recientes, favoritos, mini reproductor y temporizador de apagado.</p>
+    <p xml:lang="en">Desktop player for Indie Pop Radio: current and recent tracks, favorites, mini player and sleep timer.</p>
+  </description>
+  <launchable type="desktop-id">uy.com.indiepopradio.Player.desktop</launchable>
+  <url type="homepage">https://indiepopradio.com.uy</url>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="2.1.0" date="2026-12-28"/></releases>
+</component>

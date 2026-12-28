@@ -1,0 +1,21 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Indie Pop Radio
+GenericName=Radio online
+GenericName[en]=Online radio
+Comment=Indie pop en español desde Uruguay
+Comment[en]=Spanish-language indie pop from Uruguay
+Exec=indiepop-radio
+Icon=uy.com.indiepopradio.Player
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=radio;indie;pop;español;Uruguay;streaming;
+StartupNotify=true
+StartupWMClass=uy.com.indiepopradio.Player
+Actions=Play;
+
+[Desktop Action Play]
+Name=Escuchar en vivo
+Name[en]=Listen live
+Exec=indiepop-radio --play

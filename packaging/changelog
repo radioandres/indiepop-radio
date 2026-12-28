@@ -1,0 +1,24 @@
+indiepop-radio (2.1.0-1) unstable; urgency=medium
+
+  * Compatible con Qt 6 (PySide6); en Ubuntu sigue usando Qt 5.
+  * Nuevo identificador uy.com.indiepopradio.Player.
+  * Licencia GPL-3.0-or-later.
+
+ -- Indie Pop Radio <contacto@indiepopradio.com.uy>  Mon, 28 Dec 2026 06:20:00 -0300
+
+indiepop-radio (2.0.0-1) unstable; urgency=medium
+
+  * Nueva interfaz adaptable con la identidad del logo y tipografía Figtree.
+  * Favoritos, mini reproductor, búsqueda en Spotify y YouTube.
+  * Reconexión supervisada: detecta cortes y audio trabado.
+  * La ventana entra en pantallas chicas (mínimo 380x600).
+  * El paquete ya no instala archivos de desarrollo
+    ni documentación del servidor.
+
+ -- Indie Pop Radio <contacto@indiepopradio.com.uy>  Mon, 28 Dec 2026 05:59:00 -0300
+
+indiepop-radio (1.4.2-1) unstable; urgency=medium
+
+  * Add option to disable notifications (Settings menu).
+
+ -- Indie Pop Radio <contacto@indiepopradio.com.uy>  Sun, 20 Dec 2026 07:35:48 -0300

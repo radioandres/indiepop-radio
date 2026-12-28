@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+import sys
+from pathlib import Path
+
+# <prefijo>/bin/indiepop-radio -> <prefijo>/share/indiepop-radio (sirve en /usr y en /app)
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "share" / "indiepop-radio"))
+try:
+    from indiepop.app import main
+except ImportError as exc:
+    print(f"Falta una dependencia ({exc}): PySide6, o python3-pyqt5 y python3-pyqt5.qtmultimedia", file=sys.stderr)
+    raise SystemExit(1)
+
+raise SystemExit(main())

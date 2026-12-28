@@ -1,0 +1,16 @@
+Package: indiepop-radio
+Version: @VERSION@
+Section: sound
+Priority: optional
+Architecture: all
+Installed-Size: @SIZE@
+Depends: python3, python3-pyqt5, python3-pyqt5.qtmultimedia, libqt5multimedia5-plugins, gstreamer1.0-plugins-good
+Recommends: python3-dbus, python3-dbus.mainloop.pyqt5
+Maintainer: Indie Pop Radio <contacto@indiepopradio.com.uy>
+Homepage: https://indiepopradio.com.uy
+Description: Reproductor nativo de Indie Pop Radio
+ Escuchá Indie Pop Radio, radio online de indie pop en español desde Uruguay.
+ .
+ Muestra el tema que suena y los recientes, guarda favoritos, tiene mini
+ reproductor, temporizador de apagado, temas claro y oscuro, controles
+ multimedia del escritorio y reconexión automática.
